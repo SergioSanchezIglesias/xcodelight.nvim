@@ -4,11 +4,17 @@ A light Neovim colorscheme that mirrors Xcode's light theme, with colors sampled
 
 It started as a light counterpart to [xcodedark.nvim](https://github.com/fraeso/xcodedark.nvim) and works on its own: you don't need to install xcodedark.nvim.
 
+## Screenshots
+
+### Swift
+
+![Swift code in Neovim with xcodelight](assets/swift.png)
+
 ## Features
 
 - **Xcode's color roles**: system symbols in purple, your own symbols in green, declarations in blue and local variables in the text color.
 - **Swift**: extra Treesitter captures for declarations, argument labels and initializers, plus semantic tokens from `sourcekit-lsp`.
-- **C and C++**: a brighter set of colors, so functions, types, fields, parameters and macros are easy to tell apart.
+- **C and C++**: the same color roles as Swift, using semantic tokens from `clangd`.
 - **Plugin support**: Telescope, nvim-tree, gitsigns, bufferline, incline, lazygit, which-key, nvim-notify, snacks.nvim and blink.cmp.
 - **Transparent background** (optional).
 

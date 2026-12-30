@@ -83,17 +83,18 @@ function M.setup(colors)
 		end
 	end
 
-	-- C and C++: brighter, more distinct colours than Xcode's roles.
+	-- C and C++: the same colours as Swift. clangd does not mark library headers as
+	-- system code, so types, macros and constants always use the system colours.
 	local c = {
-		func = { fg = "#0058D0" }, -- function calls
-		func_decl = { fg = "#0058D0", bold = true }, -- function definitions
-		type = { fg = "#16803C" }, -- types
-		field = { fg = "#007A8A" }, -- struct fields
-		param = { fg = "#7A3EB8", italic = true }, -- parameters
-		macro = { fg = "#B84A00" }, -- macros, constants and enums
+		func = x.project, -- function calls
+		func_decl = x.declaration, -- function definitions
+		type = x.system_type, -- types
+		field = x.project, -- struct fields
+		param = x.plain, -- parameters
+		macro = x.system, -- macros, constants and enums
 		directive = x.keyword, -- #include, #define
-		number = { fg = "#1C00CF" }, -- numbers
-		escape = { fg = "#B84A00", bold = true }, -- \n inside strings
+		number = { fg = colors.number }, -- numbers
+		escape = { fg = colors.string }, -- \n inside strings
 	}
 	local c_groups = {
 		["@function"] = c.func_decl,
