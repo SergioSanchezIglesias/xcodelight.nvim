@@ -19,7 +19,7 @@ It started as a light counterpart to [xcodedark.nvim](https://github.com/fraeso/
 - **Xcode's color roles**: system symbols in purple, your own symbols in green, declarations in blue and local variables in the text color.
 - **Swift**: extra Treesitter captures for declarations, argument labels and initializers, plus semantic tokens from `sourcekit-lsp`.
 - **C and C++**: the same color roles as Swift, using semantic tokens from `clangd`.
-- **Plugin support**: Telescope, nvim-tree, gitsigns, bufferline, incline, lazygit, which-key, nvim-notify, snacks.nvim and blink.cmp.
+- **Plugin support**: Telescope, nvim-tree, gitsigns, bufferline, incline, lazygit, which-key, nvim-notify, snacks.nvim, blink.cmp and lualine.
 - **Transparent background** (optional).
 
 ## Language support
@@ -102,6 +102,16 @@ require("xcodelight").setup({
 ```
 
 The color names are in [`lua/xcodelight/colors.lua`](lua/xcodelight/colors.lua). Some language-specific colors are defined in [`lua/xcodelight/groups/languages.lua`](lua/xcodelight/groups/languages.lua).
+
+### lualine
+
+xcodelight includes a [lualine](https://github.com/nvim-lualine/lualine.nvim) theme. With lualine's default `theme = "auto"` it is picked up automatically. To set it yourself:
+
+```lua
+require("lualine").setup({
+  options = { theme = "xcodelight" },
+})
+```
 
 ### Swift projects
 
