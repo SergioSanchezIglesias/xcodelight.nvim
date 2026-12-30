@@ -10,6 +10,10 @@ It started as a light counterpart to [xcodedark.nvim](https://github.com/fraeso/
 
 ![Swift code in Neovim with xcodelight](assets/swift.png)
 
+### C
+
+![C code in Neovim with xcodelight](assets/c.png)
+
 ## Features
 
 - **Xcode's color roles**: system symbols in purple, your own symbols in green, declarations in blue and local variables in the text color.
@@ -17,6 +21,15 @@ It started as a light counterpart to [xcodedark.nvim](https://github.com/fraeso/
 - **C and C++**: the same color roles as Swift, using semantic tokens from `clangd`.
 - **Plugin support**: Telescope, nvim-tree, gitsigns, bufferline, incline, lazygit, which-key, nvim-notify, snacks.nvim and blink.cmp.
 - **Transparent background** (optional).
+
+## Language support
+
+For now, xcodelight is only tuned for these languages:
+
+- Swift
+- C and C++
+
+JavaScript is planned. Other languages work too, with the theme's general colors, but they haven't been fine-tuned yet.
 
 ## Requirements
 
