@@ -15,7 +15,7 @@ local colors = {
 	keyword = "#C4246E", -- Keywords (var, let, if, class, func)
 	string = "#CA2C1D", -- String literals
 	comment = "#6A7085", -- Comments
-	number = "#0078B8", -- Numbers and numeric literals
+	number = "#0067A0", -- Numbers and numeric literals
 	boolean = "#C4246E", -- Booleans (true, false)
 	function_name = "#02695C", -- Function names and calls
 	variable = "#322629", -- Variables and identifiers
@@ -48,7 +48,9 @@ local colors = {
 	search_fg = "#6B4300", -- Search match text
 
 	-- Gutter and line numbers
-	line_number = "#B8B3B4", -- Line numbers
+	line_number = "#8A8F98", -- Line numbers
+	indent_guide = "#C9CCD3", -- Indentation guides
+	indent_guide_active = "#9AA0AA", -- Guide of the current scope
 	gutter_bg = "#FFFFFF", -- Gutter background
 
 	-- Borders and UI chrome

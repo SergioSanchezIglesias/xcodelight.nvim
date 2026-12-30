@@ -92,7 +92,7 @@ function M.setup(colors)
 		field = x.project, -- struct fields
 		param = x.plain, -- parameters
 		macro = x.system, -- macros, constants and enums
-		directive = x.keyword, -- #include, #define
+		directive = x.macro, -- #include, #define: brown as in Xcode
 		number = { fg = colors.number }, -- numbers
 		escape = { fg = colors.string }, -- \n inside strings
 	}

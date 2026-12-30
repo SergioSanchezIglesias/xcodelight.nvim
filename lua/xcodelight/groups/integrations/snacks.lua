@@ -89,6 +89,11 @@ M.setup = function(colors)
 		SnacksPickerSelection = { bg = colors.visual, fg = colors.fg },
 		SnacksPickerCursor = { fg = colors.cursor, bold = true },
 		SnacksPickerVisual = { bg = colors.visual },
+
+		-- Indentation guides
+		SnacksIndent = { fg = colors.indent_guide },
+		SnacksIndentScope = { fg = colors.indent_guide_active },
+		SnacksIndentChunk = { fg = colors.indent_guide_active },
 	}
 end
 
