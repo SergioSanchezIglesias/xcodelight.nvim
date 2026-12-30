@@ -157,6 +157,8 @@ function M.setup(colors)
 	for group, style in pairs(swift) do
 		hl(0, "@" .. group .. ".swift", style)
 	end
+	-- sourcekit-lsp reports @State, @Query and similar attributes as macros
+	hl(0, "@lsp.type.macro.swift", x.system)
 end
 
 return M
